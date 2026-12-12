@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Carry Anyone</name>
+  <author>Jester</author>
+  <modVersion>1.0.0</modVersion>
+  <packageId>jester.carryanyone</packageId>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <description>Allows drafted pawns to carry any non-hostile pawn when you right-click them.</description>
+</ModMetaData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>CarryAnyone_Carry</defName>
+    <driverClass>CarryAnyone.JobDriver_CarryAnyone</driverClass>
+    <reportString>carrying TargetA.</reportString>
+    <carryThingAfterJob>true</carryThingAfterJob>
+  </JobDef>
+</Defs>
